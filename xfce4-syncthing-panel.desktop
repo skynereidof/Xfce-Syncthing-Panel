@@ -1,0 +1,9 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=Syncthing
+Comment=Sterowanie usługą i synchronizacją Syncthing
+Icon=xfce4-syncthing-panel
+X-XFCE-Module=xfce4-syncthing-panel
+X-XFCE-Internal=FALSE
+X-XFCE-API=2.0
