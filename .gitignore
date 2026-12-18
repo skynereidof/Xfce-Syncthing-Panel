@@ -1,0 +1,9 @@
+/build/
+/meson-private/
+/meson-logs/
+/meson-info/
+*.o
+*.so
+*.a
+*.swp
+*~
